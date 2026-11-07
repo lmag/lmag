@@ -8,10 +8,12 @@ Building open-source tools to streamline corporate compliance and workplace safe
 - ⚡ Fun fact: ...
 
 ## Open-Source project I work on
-- [Dolibarr.org](https://www.dolibarr.org/)
-- [GIF UI/UX](https://github.com/orgs/Dolibarr/projects/6)
-- [WordPress.org](https://wordpress.org/)
-- [Senseilms](https://github.com/Automattic/sensei)
+- [Dolibarr.org](https://www.dolibarr.org/) - 
+- [GIFF UI/UX](https://github.com/orgs/Dolibarr/projects/6) - The definition of a [GIFF for Dolibarr](https://wiki.dolibarr.org/index.php/Groupement_d%27Int%C3%A9r%C3%AAt_Fonctionnel_et_Financier_-_GIFF)
+- [WordPress.org](https://wordpress.org/) - The most beautiful website manager
+- [Senseilms](https://github.com/Automattic/sensei) - Student and course management plugin
+- [AirFree](https://github.com/Renov-it/airfree) - AirZone air conditioning management module
+
 ---
 
 ### 🛠 Tech Stack & Ecosystem
