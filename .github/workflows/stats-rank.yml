@@ -1,0 +1,79 @@
+name: Generate GitHub Stats Rank Card
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+
+    steps:
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Checkout github-readme-stats
+        uses: actions/checkout@v4
+        with:
+          repository: anuraghazra/github-readme-stats
+          path: grs
+
+      - name: Install dependencies
+        working-directory: grs
+        run: npm ci --omit=dev
+
+      - name: Render stats SVG locally
+        env:
+          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          node -e '
+            import("./grs/api/index.js").then(async ({ default: handler }) => {
+              const req = {
+                query: {
+                  username: process.env.GH_USER,
+                  show_icons: "true",
+                  theme: "tokyonight",
+                  hide_border: "true",
+                  bg_color: "0B1120",
+                  title_color: "38BDF8",
+                  icon_color: "38BDF8",
+                  text_color: "E2E8F0",
+                  ring_color: "0284C7",
+                  rank_icon: "default"
+                }
+              };
+              let output = "";
+              const res = {
+                setHeader() {},
+                send(body) { output = body; }
+              };
+              await handler(req, res);
+              if (!output.includes("<svg")) {
+                console.error("Failed to render SVG:", output);
+                process.exit(1);
+              }
+              const fs = await import("node:fs");
+              fs.writeFileSync("dist/github-stats-rank.svg", output);
+              console.log("Generated dist/github-stats-rank.svg (" + output.length + " bytes)");
+            });
+          '
+
+      - name: Push stats SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

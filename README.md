@@ -35,12 +35,10 @@ Building open-source tools to streamline corporate compliance and workplace safe
 
 <br/><br/>
 
-<!-- Carte compacte auto-générée (Stats & Activité) -->
-<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="480" />
-
-<br/><br/>
-
-<!-- Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=lmag&theme=tokyonight&hide_border=true&background=0B1120&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+<!-- Carte Stats avec note (A+/A++/S) + Streak Stats côte à côte -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lmag/lmag/output/github-stats-rank.svg" alt="GitHub Stats lmag" height="165" />
+  <img src="https://streak-stats.demolab.com?user=lmag&theme=tokyonight&hide_border=true&background=0B1120&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" height="165" />
+</p>
 
 </div>
