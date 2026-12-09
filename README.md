@@ -22,8 +22,16 @@ Building open-source tools to streamline corporate compliance and workplace safe
 
 📍 Based in Montpellier, South of France ☀️
 ---
-### 📊 My GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=lmag&show_icons=true&theme=radical" alt="Stats" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lmag&theme=radical" alt="Streak" height="150" />
-</p>
+### 📊 Live Telemetry & GitHub Metrics
+
+<div align="center">
+
+<!-- Carte complète auto-générée (Stats, Langages, Achievements, Calendrier 3D) -->
+<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="100%" />
+
+<br/><br/>
+
+<!-- Streak Stats (fonctionnel) -->
+<img src="https://streak-stats.demolab.com?user=lmag&theme=tokyonight&hide_border=true&background=0B1120&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+</div>
