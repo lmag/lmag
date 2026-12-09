@@ -37,7 +37,7 @@ jobs:
 
       - name: Render stats SVG locally
         env:
-          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+          PAT_1: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: |
           mkdir -p dist
@@ -63,7 +63,7 @@ jobs:
                 send(body) { output = body; }
               };
               await handler(req, res);
-              if (!output.includes("<svg")) {
+              if (!output.includes("<svg") || output.includes("Something went wrong!")) {
                 console.error("Failed to render SVG:", output);
                 process.exit(1);
               }
