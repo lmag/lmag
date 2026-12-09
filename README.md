@@ -26,8 +26,8 @@ Building open-source tools to streamline corporate compliance and workplace safe
 
 <div align="center">
 
-<!-- Carte complète auto-générée (Stats, Langages, Achievements, Calendrier 3D) -->
-<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="100%" />
+<!-- Carte compacte auto-générée (Stats & Calendrier 3D) -->
+<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="520" />
 
 <br/><br/>
 
