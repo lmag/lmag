@@ -26,12 +26,21 @@ Building open-source tools to streamline corporate compliance and workplace safe
 
 <div align="center">
 
-<!-- Carte compacte auto-générée (Stats & Calendrier 3D) -->
-<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="520" />
+<!-- Snake animé sur la grille de contributions -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lmag/lmag/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lmag/lmag/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/lmag/lmag/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 <br/><br/>
 
-<!-- Streak Stats (fonctionnel) -->
+<!-- Carte compacte auto-générée (Stats & Activité) -->
+<img src="https://raw.githubusercontent.com/lmag/lmag/output/github-metrics.svg" alt="GitHub Metrics lmag" width="480" />
+
+<br/><br/>
+
+<!-- Streak Stats -->
 <img src="https://streak-stats.demolab.com?user=lmag&theme=tokyonight&hide_border=true&background=0B1120&ring=0284C7&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
 </div>
