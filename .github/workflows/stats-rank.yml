@@ -47,6 +47,8 @@ jobs:
                 query: {
                   username: process.env.GH_USER,
                   show_icons: "true",
+                  include_all_commits: "true",
+                  count_private: "true",
                   theme: "tokyonight",
                   hide_border: "true",
                   bg_color: "0B1120",
