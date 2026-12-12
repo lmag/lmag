@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Laurent Magnin's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  : 3134, Total PRs: 523, Total Issues: 3141, Contributed to (last year): 64</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  : 3136, Total PRs: 523, Total Issues: 3141, Contributed to (last year): 64</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.19352052192178;
+        stroke-dashoffset: 82.18691031485085;
       }
     }
   
